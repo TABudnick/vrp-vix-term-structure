@@ -1,0 +1,25 @@
+# Local data caches (reproducible via `python run_pipeline.py`)
+data/raw/
+data/processed/
+
+# Python & pytest artifacts
+__pycache__/
+*.py[cod]
+*\$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+
+# Jupyter & IDE files
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+
+# Virtual / Conda environments
+.venv/
+venv/
+env/
